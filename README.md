@@ -33,7 +33,7 @@ Past the daily limit, free calls return HTTP 429 until the reset. To keep going 
 ## Setup
 
 ```bash
-git clone <this repo> && cd free-llm-api-examples
+git clone https://github.com/vaaya-ai/free-llm-api-examples && cd free-llm-api-examples
 export VAAYA_API_KEY=...        # or copy .env.example to .env and load it your way
 ```
 

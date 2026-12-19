@@ -1,0 +1,14 @@
+{
+  "name": "free-llm-api-examples-node",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "quickstart": "node quickstart.mjs",
+    "ai-sdk": "node ai-sdk.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^3.0.0",
+    "ai": "^7.1.0",
+    "openai": "^7.0.0"
+  }
+}

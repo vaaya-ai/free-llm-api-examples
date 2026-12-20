@@ -28,7 +28,7 @@
       "parameters": {
         "model": {
           "__rl": true,
-          "value": "deepseek/deepseek-v4-flash:free",
+          "value": "deepseek/deepseek-v4.1-flash:free",
           "mode": "id"
         },
         "options": {
@@ -36,7 +36,7 @@
         }
       },
       "id": "5b0c7a2e-1f7e-4d4a-9a51-0c2b8f7d1a03",
-      "name": "Free model (DeepSeek V4 Flash)",
+      "name": "Free model (DeepSeek V4.1 Flash)",
       "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
       "typeVersion": 1.2,
       "position": [180, 220],
@@ -62,7 +62,7 @@
     "When chat message received": {
       "main": [[{ "node": "AI Agent", "type": "main", "index": 0 }]]
     },
-    "Free model (DeepSeek V4 Flash)": {
+    "Free model (DeepSeek V4.1 Flash)": {
       "ai_languageModel": [[{ "node": "AI Agent", "type": "ai_languageModel", "index": 0 }]]
     },
     "Memory": {

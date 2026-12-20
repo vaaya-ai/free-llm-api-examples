@@ -1,4 +1,4 @@
-"""Ask questions about a long PDF with DeepSeek V4 Flash (1M token context).
+"""Ask questions about a long PDF with DeepSeek V4.1 Flash (1M token context).
 
     pip install openai pypdf
     export VAAYA_API_KEY=...
@@ -11,7 +11,7 @@ Do the maths before you start. Every question sends the whole PDF again, and
 the free tier is 200,000 tokens a day. A 50,000-token PDF (about 100 pages of
 text) gives you around three questions a day. Ask several questions in one
 message to get more out of it. For bigger files or more questions, add credit
-and pass --model deepseek/deepseek-v4-flash (the paid version of the same model).
+and pass --model deepseek/deepseek-v4.1-flash (the paid version of the same model).
 """
 
 import argparse
@@ -24,7 +24,7 @@ FREE_DAILY_TOKENS = 200_000
 
 parser = argparse.ArgumentParser()
 parser.add_argument("pdf")
-parser.add_argument("--model", default="deepseek/deepseek-v4-flash:free")
+parser.add_argument("--model", default="deepseek/deepseek-v4.1-flash:free")
 args = parser.parse_args()
 
 client = OpenAI(
@@ -41,7 +41,7 @@ if args.model.endswith(":free"):
     if approx_tokens > FREE_DAILY_TOKENS * 0.8:
         raise SystemExit(
             "This PDF is too big for the free daily allowance. "
-            "Use a smaller file or a paid model with --model deepseek/deepseek-v4-flash."
+            "Use a smaller file or a paid model with --model deepseek/deepseek-v4.1-flash."
         )
     print(
         "Each question costs at least that much. Expect about "

@@ -1,6 +1,6 @@
 # free-llm-api-examples
 
-Copy-paste examples for a free, OpenAI-compatible LLM API. Four open models (GPT-OSS 120B, DeepSeek V4 Flash, Gemma 4 26B, GPT-OSS 20B), plus text to speech and speech to text, on one key.
+Copy-paste examples for a free, OpenAI-compatible LLM API. Four open models (GPT-OSS 120B, DeepSeek V4.1 Flash, Gemma 4 26B, GPT-OSS 20B), plus text to speech and speech to text, on one key.
 
 **Get a free key:** [vaaya.ai/free-llm-api](https://vaaya.ai/free-llm-api?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=examples-readme). Sign in, connect a GitHub account that is at least 90 days old, copy the key. No card.
 
@@ -23,12 +23,12 @@ We run this API (Vaaya) and wrote these examples. Issues and pull requests are w
 | Model id | Model | Context | Good for |
 | --- | --- | --- | --- |
 | `openai/gpt-oss-120b:free` | GPT-OSS 120B | 131K | Reasoning and tool calling |
-| `deepseek/deepseek-v4-flash:free` | DeepSeek V4 Flash | 1M | Long documents and coding |
+| `deepseek/deepseek-v4.1-flash:free` | DeepSeek V4.1 Flash | 1M | Long documents and coding |
 | `google/gemma-4-26b-a4b-it:free` | Gemma 4 26B | 262K | Images in, many languages |
 | `openai/gpt-oss-20b:free` | GPT-OSS 20B | 131K | The fastest replies |
-| `vaaya/free` | GPT-OSS 120B, with DeepSeek V4 Flash as fallback | | When you don't want to pick |
+| `vaaya/free` | GPT-OSS 120B, with DeepSeek V4.1 Flash as fallback | | When you don't want to pick |
 
-Past the daily limit, free calls return HTTP 429 until the reset. To keep going the same day, add credit ($5 by card, or ₹99 by UPI in India) and switch to a paid model on the same key, for example `deepseek/deepseek-v4-flash`.
+Past the daily limit, free calls return HTTP 429 until the reset. To keep going the same day, add credit ($5 by card, or ₹99 by UPI in India) and switch to a paid model on the same key, for example `deepseek/deepseek-v4.1-flash`.
 
 ## Setup
 
@@ -47,7 +47,7 @@ Every example reads the key from `VAAYA_API_KEY`. Never commit a real key.
 | python | `streaming.py` | Streaming tokens as they arrive |
 | python | `tool_calling.py` | A function the model calls, then a final answer |
 | python | `telegram_bot.py` | A Telegram bot with per-chat memory |
-| python | `chat_with_pdf.py` | Questions about a whole PDF with DeepSeek V4 Flash's 1M context |
+| python | `chat_with_pdf.py` | Questions about a whole PDF with DeepSeek V4.1 Flash's 1M context |
 | python | `langchain_example.py` | LangChain's `ChatOpenAI` pointed at the free API |
 | node | `quickstart.mjs` | One call with the OpenAI SDK for Node |
 | node | `ai-sdk.mjs` | The Vercel AI SDK: `generateText` and `streamText` |

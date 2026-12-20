@@ -23,7 +23,7 @@ console.log(usage)
 
 // The same, streamed. In a Next.js route you would return result.toTextStreamResponse().
 const result = streamText({
-  model: vaaya('deepseek/deepseek-v4-flash:free'),
+  model: vaaya('deepseek/deepseek-v4.1-flash:free'),
   prompt: 'Write a haiku about a merge conflict.',
 })
 for await (const part of result.textStream) process.stdout.write(part)

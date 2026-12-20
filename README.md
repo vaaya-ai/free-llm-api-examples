@@ -26,7 +26,7 @@ We run this API (Vaaya) and wrote these examples. Issues and pull requests are w
 | `deepseek/deepseek-v4.1-flash:free` | DeepSeek V4.1 Flash | 1M | Long documents and coding |
 | `google/gemma-4-26b-a4b-it:free` | Gemma 4 26B | 262K | Images in, many languages |
 | `openai/gpt-oss-20b:free` | GPT-OSS 20B | 131K | The fastest replies |
-| `vaaya/free` | GPT-OSS 120B, with DeepSeek V4.1 Flash as fallback | | When you don't want to pick |
+| `vaaya/free` | DeepSeek V4.1 Flash, with GPT-OSS 120B as fallback | | When you don't want to pick |
 
 Past the daily limit, free calls return HTTP 429 until the reset. To keep going the same day, add credit ($5 by card, or ₹99 by UPI in India) and switch to a paid model on the same key, for example `deepseek/deepseek-v4.1-flash`.
 

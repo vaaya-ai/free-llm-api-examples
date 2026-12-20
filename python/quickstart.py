@@ -19,7 +19,7 @@ client = OpenAI(
 # with_raw_response gives us the headers too. The free tier sends
 # x-vaaya-free-tokens-left and x-vaaya-free-resets-in-seconds on every call.
 raw = client.chat.completions.with_raw_response.create(
-    model="openai/gpt-oss-120b:free",  # or "vaaya/free", which points here
+    model="openai/gpt-oss-120b:free",  # or "vaaya/free" for DeepSeek V4.1 Flash
     messages=[
         {"role": "user", "content": "Explain HTTP 429 to a new developer in three sentences."}
     ],

@@ -15,7 +15,7 @@ const client = new OpenAI({
 // x-vaaya-free-tokens-left and x-vaaya-free-resets-in-seconds on every call.
 const { data: reply, response } = await client.chat.completions
   .create({
-    model: 'openai/gpt-oss-120b:free', // or 'vaaya/free', which points here
+    model: 'openai/gpt-oss-120b:free', // or 'vaaya/free' for DeepSeek V4.1 Flash
     messages: [{ role: 'user', content: 'Explain HTTP 429 to a new developer in three sentences.' }],
   })
   .withResponse()

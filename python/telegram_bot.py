@@ -23,7 +23,7 @@ client = AsyncOpenAI(
     base_url="https://vaaya.ai/api/llm/v1",
     api_key=os.environ["VAAYA_API_KEY"],
 )
-MODEL = "vaaya/free"  # GPT-OSS 120B, falls back to DeepSeek V4.1 Flash if it is busy
+MODEL = "vaaya/free"  # DeepSeek V4.1 Flash, falls back to GPT-OSS 120B if it is busy
 SYSTEM = "You are a helpful assistant in a Telegram chat. Keep answers short and use plain text."
 
 history: dict[int, deque] = defaultdict(lambda: deque(maxlen=10))
